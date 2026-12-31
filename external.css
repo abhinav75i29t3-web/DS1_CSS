@@ -1,0 +1,16 @@
+/* Element selector */
+div{
+    height: 100px;
+    width: 100px;
+    padding: 5px;
+    margin: 10px;
+    border: 1px double black;
+    text-align: center;
+    /* box-sizing: border-box; */
+
+}
+
+/* Class selector */
+
+
+/* Id selector */
